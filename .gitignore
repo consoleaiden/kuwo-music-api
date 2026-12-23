@@ -1,0 +1,15 @@
+# 大体积原始素材与运行产物
+mobile.apk
+frida-server
+analysis_out/
+.workbuddy/
+
+# 临时 / 系统文件
+*.log
+*.tmp
+*.pid
+.DS_Store
+Thumbs.db
+__pycache__/
+node_modules/
+api_docs.html
