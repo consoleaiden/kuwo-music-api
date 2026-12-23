@@ -63,7 +63,7 @@ GET  /api/health
 {
   "ok": true,
   "query": { "song": "晴天", "artist": "周杰伦", "quality": "320k" },
-  "match": { "rid": 228908, "name": "晴天", "artist": "周杰伦", "album": "叶惠美", "score": 1, "index": 0, "total": 20 },
+  "match": { "rid": "228908", "name": "晴天", "artist": "周杰伦", "album": "叶惠美", "score": 1, "titleSim": 1, "artistSim": 1, "index": 0, "listTotal": 20, "total": "5883" },
   "play": { "url": "https://...", "format": "mp3", "bitrate": 320, "expectBitrate": 320, "downgraded": false, "duration": 269, "ekey": "...", "quality": "320k" },
   "elapsedMs": 0
 }
